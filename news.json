@@ -10,7 +10,7 @@
       "Bu yüzden yüzdeye tek başına değil, çözünürlükle birlikte bakın. 1080p'de işlemci yükü artar, 4K'da kart daha fazla çalışır. Ama zayıf bir işlemci 4K'da da ağır sahnelerde ve 1% low değerlerinde kendini belli edebilir.",
       "Son olarak monitörünüzün yenileme hızını düşünün. 60 Hz bir ekranda küçük bir CPU sınırı hissedilmeyebilir; 165 Hz bir ekranda ise aynı fark açıkça görülür. Yani sonuç, ihtiyacınızla birlikte yorumlanmalıdır."
     ],
-    "source": "Kendi yorumum · Uygulamadaki hesaplama mantığına dayanır"
+    "source": "Baran Deniz"
   },
   {
     "id": 2,
@@ -23,7 +23,7 @@
       "Bu avantaj en çok CS2 ve Valorant gibi yüksek FPS hedefleyen rekabetçi oyunlarda ve işlemciyi yoran simülasyon ağırlıklı oyunlarda görülür. Uygulamadaki FPS tahmininde de bu yüzden X3D modellere rekabetçi oyunlarda ek bir artı tanımlı.",
       "Öte yandan 4K'da ekran kartı sınır olduğu için X3D ile sıradan bir işlemci arasındaki fark küçülür. Bütçeniz kısıtlıysa ve 4K oynayacaksanız, farkı ekran kartına yatırmak çoğu zaman daha mantıklıdır."
     ],
-    "source": "Kendi yorumum · Genel mimari bilgisi"
+    "source": "Baran Deniz"
   },
   {
     "id": 1,
@@ -36,6 +36,6 @@
       "Sorun 1440p ve 4K'da başlar. Çözünürlük yükseldikçe ve doku kalitesi arttıkça VRAM dolar; bu durumda FPS ortalaması iyi görünse bile ani takılmalar yaşanabilir. Uygulamanın 2K/4K'da 8 GB kartlar için gösterdiği VRAM uyarısı tam olarak bunu hatırlatır.",
       "Kartı iki-üç yıl kullanmayı planlıyorsanız, bütçeniz izin veriyorsa 12 GB veya 16 GB VRAM'li bir model daha güvenli bir yatırımdır."
     ],
-    "source": "Kendi yorumum · Uygulamadaki VRAM uyarı mantığına dayanır"
+    "source": "Baran Deniz"
   }
 ]
