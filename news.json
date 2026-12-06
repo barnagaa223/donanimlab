@@ -1,0 +1,41 @@
+[
+  {
+    "id": 3,
+    "tag": "Yorum",
+    "date": "06.12.2026",
+    "title": "Darboğaz yüzdesini doğru okumak",
+    "summary": "Hesaplayıcının verdiği yüzde bir hüküm değil, bir yön göstergesidir. Neye bakmanız gerektiğini anlatıyorum.",
+    "body": [
+      "Darboğaz hesaplayıcılar sık sık yanlış anlaşılır. Bir sistemde ekran kartının %100 çalışması hata değil, aksine işlemcinin kartı doyurabildiğinin işaretidir. Asıl sorun, kart çok güçlü olduğu halde işlemci kare hazırlayamadığı için GPU'nun beklemede kalmasıdır.",
+      "Bu yüzden yüzdeye tek başına değil, çözünürlükle birlikte bakın. 1080p'de işlemci yükü artar, 4K'da kart daha fazla çalışır. Ama zayıf bir işlemci 4K'da da ağır sahnelerde ve 1% low değerlerinde kendini belli edebilir.",
+      "Son olarak monitörünüzün yenileme hızını düşünün. 60 Hz bir ekranda küçük bir CPU sınırı hissedilmeyebilir; 165 Hz bir ekranda ise aynı fark açıkça görülür. Yani sonuç, ihtiyacınızla birlikte yorumlanmalıdır."
+    ],
+    "source": "Kendi yorumum · Uygulamadaki hesaplama mantığına dayanır"
+  },
+  {
+    "id": 2,
+    "tag": "CPU",
+    "date": "06.12.2026",
+    "title": "X3D işlemciler oyunlarda neden öne çıkıyor?",
+    "summary": "Büyük L3 önbellek, oyunlarda işlemcinin belleği bekleme süresini azaltıyor. Peki herkes için gerekli mi?",
+    "body": [
+      "X3D serisi işlemcilerin en belirgin özelliği, çipin üzerine eklenen ek önbellektir. Oyunlar küçük ve sık erişilen verilerle çalıştığı için, bu veriler önbellekte durduğunda işlemci ana belleği beklemek zorunda kalmaz.",
+      "Bu avantaj en çok CS2 ve Valorant gibi yüksek FPS hedefleyen rekabetçi oyunlarda ve işlemciyi yoran simülasyon ağırlıklı oyunlarda görülür. Uygulamadaki FPS tahmininde de bu yüzden X3D modellere rekabetçi oyunlarda ek bir artı tanımlı.",
+      "Öte yandan 4K'da ekran kartı sınır olduğu için X3D ile sıradan bir işlemci arasındaki fark küçülür. Bütçeniz kısıtlıysa ve 4K oynayacaksanız, farkı ekran kartına yatırmak çoğu zaman daha mantıklıdır."
+    ],
+    "source": "Kendi yorumum · Genel mimari bilgisi"
+  },
+  {
+    "id": 1,
+    "tag": "GPU",
+    "date": "06.12.2026",
+    "title": "8 GB VRAM'li ekran kartı bugün hâlâ mantıklı mı?",
+    "summary": "8 GB kart almadan önce çözünürlüğe, oynadığınız oyunlara ve kartı ne kadar süre kullanacağınıza bakmak gerekir.",
+    "body": [
+      "1080p'de ve rekabetçi oyunlarda 8 GB VRAM çoğu zaman yeterlidir. Doku ayarlarını makul tutarsanız bu sınıf kartlar hâlâ akıcı bir deneyim verir.",
+      "Sorun 1440p ve 4K'da başlar. Çözünürlük yükseldikçe ve doku kalitesi arttıkça VRAM dolar; bu durumda FPS ortalaması iyi görünse bile ani takılmalar yaşanabilir. Uygulamanın 2K/4K'da 8 GB kartlar için gösterdiği VRAM uyarısı tam olarak bunu hatırlatır.",
+      "Kartı iki-üç yıl kullanmayı planlıyorsanız, bütçeniz izin veriyorsa 12 GB veya 16 GB VRAM'li bir model daha güvenli bir yatırımdır."
+    ],
+    "source": "Kendi yorumum · Uygulamadaki VRAM uyarı mantığına dayanır"
+  }
+]
