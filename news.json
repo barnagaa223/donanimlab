@@ -37,5 +37,20 @@
       "Kartı iki-üç yıl kullanmayı planlıyorsanız, bütçeniz izin veriyorsa 12 GB veya 16 GB VRAM'li bir model daha güvenli bir yatırımdır."
     ],
     "source": "Baran Deniz"
-  }
-]
+  },
+  {
+    "id": 4,
+    "tag": "GPU",
+    "date": "10.12.2026",
+    "title": "Ekran Kartı Savaşları: NVIDIA mı, AMD mi Seçmelisiniz?",
+    "summary": "Haydi Beraber Bakalım.",
+    "body": [
+     "Ekran kartı alırken öncelikle kullanım amacınızı, hedeflediğiniz FPS değerini ve hangi çözünürlükte oyun oynayacağınızı belirlemelisiniz.",
+      "Saf rasterizasyon performansı, yüksek VRAM kapasitesi ve fiyat-performans dengesi arayan oyuncular için AMD modelleri bütçe dostu güçlü alternatifler sunar.",
+      "Gelişmiş ışın izleme (Ray Tracing), DLSS kare oluşturma teknolojisi ve içerik üretimi ile yapay zeka iş yükleri söz konusu olduğunda ise NVIDIA CUDA çekirdekleriyle öne çıkar.",
+      "Güncel oyunlarda yüksek doku paketlerini sorunsuz açabilmek için özellikle 2K ve 4K çözünürlüklerde en az 12 GB veya 16 GB VRAM sunan modellere yönelmek geleceğe dönük bir yatırım olacaktır.",
+      "Linux tabanlı sistemlerde açık kaynak sürücü uyumluluğu arayan kullanıcılar AMD tarafında çok daha akıcı bir deneyim yakalayabilir.",
+      "Bütçenizi netleştirdikten sonra aynı fiyat bandındaki rakip modelleri karşılaştırın, kasa içi hava akışınızı ve güç kaynağınızın seçtiğiniz kartı besleyebildiğini mutlaka kontrol edin."
+    ],
+    "source": "Baran Deniz"
+  },
